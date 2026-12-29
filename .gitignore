@@ -1,0 +1,16 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+.kotlin/
+local.properties
+.cxx/
+
+# Signing artifacts (kept locally, never committed)
+my-upload-key.jks
+signing-pass.txt
+
+# Misc
+*.iml
+.idea/
+.DS_Store

@@ -78,5 +78,5 @@ Copyright © 2026 Raphy ([Psychoghost](https://github.com/Psychoghost))
 ---
 
 <p align="center">
-  <sub>Built with ⚡ by Raphy</sub>
+  <sub>Built with ❤️ by Raphy</sub>
 </p>

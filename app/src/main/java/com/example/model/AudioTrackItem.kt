@@ -103,25 +103,8 @@ object AudioNexusLibrary {
     // Stock audio files removed per user requirement.
     val defaultTracks: List<AudioTrackItem> = emptyList()
 
-    // Curated internet radio station: NewCity Radio
-    val curatedStreams: List<AudioTrackItem> = listOf(
-        AudioTrackItem(
-            id = "stream_newcity_radio",
-            title = "NewCity Radio",
-            artist = "NewCity Radio Live",
-            album = "Live Webcast",
-            uri = "https://s3.free-shoutcast.com/stream/18246",
-            artworkUri = "https://newcityradio.wpcomstaging.com/wp-content/uploads/2026/09/img_0502.jpeg",
-            isStream = true,
-            format = "SHOUTCAST v2",
-            sampleRate = "44.1 kHz",
-            bitDepth = "16-bit",
-            bitrate = "320 kbps",
-            streamGenre = "Electronic • 80s • Podcasts",
-            streamServer = "Shoutcast DNAS v2",
-            folderName = "Internet Radio Streams"
-        )
-    )
+    // Curated internet radio stations (users add their own via the Streams screen)
+    val curatedStreams: List<AudioTrackItem> = emptyList()
 
     val folderPresets: List<MusicFolderPreset> = listOf(
         MusicFolderPreset(
@@ -130,12 +113,6 @@ object AudioNexusLibrary {
             description = "All music files discovered from device storage",
             tracks = emptyList()
         ),
-        MusicFolderPreset(
-            id = "folder_streams",
-            name = "Internet Radio Streams",
-            description = "24/7 Shoutcast and Icecast high-fidelity internet radio streams",
-            tracks = curatedStreams
-        )
     )
 }
 

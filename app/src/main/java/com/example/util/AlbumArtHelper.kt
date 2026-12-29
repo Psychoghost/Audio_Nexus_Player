@@ -74,18 +74,9 @@ object AlbumArtHelper {
     private fun buildFallbackKey(track: AudioTrackItem?, targetSize: Int): String {
         return when {
             track == null -> "idle_${targetSize}"
-            isNewCityTrack(track) -> "newcity_${targetSize}"
             track.isStream -> "radio_${track.title.take(14).uppercase()}_${targetSize}"
             else -> "vinyl_${track.format}_${targetSize}"
         }
-    }
-
-    fun isNewCityTrack(track: AudioTrackItem?): Boolean {
-        if (track == null) return false
-        return track.id == "stream_newcity_radio" ||
-            track.uri.contains("18246") ||
-            track.title.contains("NewCity", ignoreCase = true) ||
-            track.artworkUri?.contains("newcityradio", ignoreCase = true) == true
     }
 
     /**
@@ -108,7 +99,6 @@ object AlbumArtHelper {
     ): Boolean {
         if (track == null) return true
         if (memoryCache.get(buildCacheKey(track, targetSize)) != null) return true
-        if (isNewCityTrack(track)) return true
         if (track.isStream && track.artworkUri.isNullOrBlank()) return true
         if (track.artworkUri.isNullOrBlank() && noEmbeddedArtCache.get(track.uri) == true) return true
         return false
@@ -128,18 +118,7 @@ object AlbumArtHelper {
         val fallbackKey = buildFallbackKey(track, targetSize)
         fallbackCache.get(fallbackKey)?.let { return it }
 
-        var rawBitmap: Bitmap? = null
-        if (track != null && isNewCityTrack(track)) {
-            try {
-                val resId = context.resources.getIdentifier("ic_newcity_radio", "drawable", context.packageName)
-                if (resId != 0) {
-                    rawBitmap = BitmapFactory.decodeResource(context.resources, resId)
-                }
-            } catch (_: Throwable) {}
-        }
-
         val generated = when {
-            rawBitmap != null -> createRoundedAndFramedArtwork(rawBitmap, targetSize)
             track?.isStream == true -> generateRadioStationArtwork(track, targetSize)
             else -> generateRetroVinylArtwork(track, targetSize)
         }
@@ -159,7 +138,7 @@ object AlbumArtHelper {
         val cacheKey = buildCacheKey(track, targetSize)
         memoryCache.get(cacheKey)?.let { return it }
 
-        if (track == null || isNewCityTrack(track) || (track.isStream && track.artworkUri.isNullOrBlank())) {
+        if (track == null || (track.isStream && track.artworkUri.isNullOrBlank())) {
             return getInstantPlaceholderBitmap(context, track, targetSize)
         }
 
@@ -195,13 +174,6 @@ object AlbumArtHelper {
         var rawBitmap: Bitmap? = null
 
         if (track != null) {
-            // Priority: Official bundled station icon for NewCity Radio (instant, 0ms latency)
-            if (isNewCityTrack(track)) {
-                val fallback = getInstantPlaceholderBitmap(context, track, targetSize)
-                memoryCache.put(cacheKey, fallback)
-                return fallback
-            }
-
             if (track.isStream) {
                 // Radio streams: NEVER call ContentResolver or MediaMetadataRetriever (prevents UI freeze)
                 if (!track.artworkUri.isNullOrBlank()) {
@@ -307,19 +279,6 @@ object AlbumArtHelper {
                 val cached = networkArtCache.get(artUriStr)
                 if (cached != null) {
                     return cached
-                }
-                // Immediate fallback to bundled official logo for NewCity Radio
-                if (artUriStr.contains("newcityradio")) {
-                    try {
-                        val resId = context.resources.getIdentifier("ic_newcity_radio", "drawable", context.packageName)
-                        if (resId != 0) {
-                            val bmp = BitmapFactory.decodeResource(context.resources, resId)
-                            if (bmp != null) {
-                                networkArtCache.put(artUriStr, bmp)
-                                return bmp
-                            }
-                        }
-                    } catch (_: Throwable) {}
                 }
                 // Asynchronously fetch web image on IO dispatcher so main thread NEVER blocks or freezes!
                 if (pendingDownloads.add(artUriStr)) {

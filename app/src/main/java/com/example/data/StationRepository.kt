@@ -79,21 +79,9 @@ class StationRepository(context: Context) {
         return try {
             val array = JSONArray(jsonString)
             val list = mutableListOf<AudioTrackItem>()
-            var updated = false
             for (i in 0 until array.length()) {
                 val obj = array.getJSONObject(i)
-                var track = jsonToTrack(obj)
-                if (track.uri.contains("stream.rcast.net/73952") || track.uri.contains("rcast.net/73952")) {
-                    track = track.copy(
-                        uri = "https://s3.free-shoutcast.com/stream/18246",
-                        artworkUri = track.artworkUri ?: "https://newcityradio.wpcomstaging.com/wp-content/uploads/2026/09/img_0502.jpeg"
-                    )
-                    updated = true
-                }
-                list.add(track)
-            }
-            if (updated) {
-                writeStationsToPrefs(list)
+                list.add(jsonToTrack(obj))
             }
             list
         } catch (e: Exception) {
@@ -255,10 +243,7 @@ class StationRepository(context: Context) {
             isBundledHighRes = obj.optBoolean("isBundledHighRes", false),
             folderName = obj.optString("folderName", "Music"),
             trackNumber = obj.optInt("trackNumber", 1),
-            artworkUri = obj.optString("artworkUri").takeIf { it.isNotBlank() }
-                ?: if (rawId == "stream_newcity_radio" || obj.optString("title").contains("NewCity", ignoreCase = true) || obj.optString("uri").contains("18246")) {
-                    "https://newcityradio.wpcomstaging.com/wp-content/uploads/2026/09/img_0502.jpeg"
-                } else null,
+            artworkUri = obj.optString("artworkUri").takeIf { it.isNotBlank() },
             fileSizeBytes = obj.optLong("fileSizeBytes", 0L),
             channelCount = obj.optInt("channelCount", 2),
             sampleRateHz = obj.optInt("sampleRateHz", 0),

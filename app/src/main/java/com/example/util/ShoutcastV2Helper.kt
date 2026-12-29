@@ -51,11 +51,8 @@ object ShoutcastV2Helper {
                 }
             }
 
-            // Handle rcast.net proxy URLs (stream.rcast.net/73952)
+            // Handle rcast.net proxy URLs (stream.rcast.net/<stationId>)
             if (urlStr.contains("rcast.net", ignoreCase = true)) {
-                if (urlStr.contains("73952")) {
-                    return@withContext "https://s3.free-shoutcast.com/stream/18246"
-                }
                 val stationId = Regex("""/(\d+)""").find(path)?.groupValues?.get(1)
                 if (stationId != null) {
                     val direct = resolveRcastDirectoryStream(stationId)

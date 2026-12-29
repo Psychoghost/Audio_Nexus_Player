@@ -840,12 +840,6 @@ class AudioNexusAudioEngine private constructor(private val context: Context) {
                     } else {
                         track.uri
                     }
-                    if (safeUriStr.contains("stream.rcast.net/73952", ignoreCase = true) ||
-                        safeUriStr.contains("rcast.net/73952", ignoreCase = true) ||
-                        safeUriStr.contains("rcast.net/dir/73952", ignoreCase = true)
-                    ) {
-                        safeUriStr = "https://s3.free-shoutcast.com/stream/18246"
-                    }
                     val streamUri = Uri.parse(safeUriStr)
                     val headers = mapOf(
                         "User-Agent" to "AudioNexus-ShoutcastV2/8.0 (Android Hi-Fi)",
@@ -924,11 +918,7 @@ class AudioNexusAudioEngine private constructor(private val context: Context) {
                         coroutineScope.launch {
                             delay(1500)
                             if (playbackSessionId.get() != sessionId) return@launch
-                            var retryTrack = track
-                            if (track.uri.contains("rcast.net") && !track.uri.contains("free-shoutcast.com")) {
-                                retryTrack = track.copy(uri = "https://s3.free-shoutcast.com/stream/18246")
-                            }
-                            playViaMediaPlayer(retryTrack, sessionId)
+                            playViaMediaPlayer(track, sessionId)
                         }
                         return@setOnErrorListener true
                     }

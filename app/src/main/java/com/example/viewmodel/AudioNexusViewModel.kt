@@ -129,10 +129,10 @@ class AudioNexusViewModel(application: Application) : AndroidViewModel(applicati
     fun setPauseOnCall(enabled: Boolean) = audioEngine.setPauseOnCallEnabled(enabled)
     fun togglePauseOnCall() = audioEngine.setPauseOnCallEnabled(!audioEngine.isPauseOnCallEnabled.value)
 
-    private val _customStreamUrl = MutableStateFlow("https://stream.rcast.net/73952")
+    private val _customStreamUrl = MutableStateFlow("")
     val customStreamUrl: StateFlow<String> = _customStreamUrl.asStateFlow()
 
-    private val _customStreamName = MutableStateFlow("NewCity Radio")
+    private val _customStreamName = MutableStateFlow("My Stream")
     val customStreamName: StateFlow<String> = _customStreamName.asStateFlow()
 
     // Saved & Persisted Radio Stations
@@ -647,7 +647,6 @@ class AudioNexusViewModel(application: Application) : AndroidViewModel(applicati
                 !iconUrl.isNullOrBlank() -> iconUrl.trim()
                 url.contains("somafm.com") -> "https://somafm.com/img3/groovesalad-400.jpg"
                 url.contains("radioparadise.com") -> "https://img.radioparadise.com/covers/l/cover_default.jpg"
-                url.contains("18246") || name.contains("NewCity", ignoreCase = true) -> "https://newcityradio.wpcomstaging.com/wp-content/uploads/2026/09/img_0502.jpeg"
                 else -> null
             }
             val track = AudioTrackItem(

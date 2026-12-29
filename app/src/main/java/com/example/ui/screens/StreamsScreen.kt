@@ -239,20 +239,6 @@ fun StreamsScreen(
                                 .background(skin.buttonBg)
                                 .border(0.5.dp, skin.buttonBorder, RoundedCornerShape(2.dp))
                                 .clickable {
-                                    onNameChange("NewCity Radio (Featured)")
-                                    onUrlChange("https://s3.free-shoutcast.com/stream/18246")
-                                    customIconUrl = "https://newcityradio.wpcomstaging.com/wp-content/uploads/2026/09/img_0502.jpeg"
-                                }
-                                .padding(horizontal = 6.dp, vertical = 3.dp)
-                        ) {
-                            Text("+ NewCity Radio", color = Color(0xFFF59E0B), fontSize = 9.sp, fontFamily = FontFamily.Monospace)
-                        }
-                        Box(
-                            modifier = Modifier
-                                .clip(RoundedCornerShape(2.dp))
-                                .background(skin.buttonBg)
-                                .border(0.5.dp, skin.buttonBorder, RoundedCornerShape(2.dp))
-                                .clickable {
                                     onNameChange("SomaFM Groove Salad (Icecast v2)")
                                     onUrlChange("https://ice1.somafm.com/groovesalad-256-mp3")
                                     customIconUrl = "https://somafm.com/img3/groovesalad-400.jpg"
@@ -601,16 +587,6 @@ private fun StreamCardItem(
                             fontFamily = FontFamily.Monospace,
                             maxLines = 1
                         )
-                        if (stream.id == "stream_newcity_radio") {
-                            Spacer(modifier = Modifier.width(4.dp))
-                            Text(
-                                text = "★ FEATURED",
-                                color = Color(0xFFF59E0B),
-                                fontSize = 8.sp,
-                                fontWeight = FontWeight.Bold,
-                                fontFamily = FontFamily.Monospace
-                            )
-                        }
                         if (isSaved) {
                             Spacer(modifier = Modifier.width(4.dp))
                             Text(

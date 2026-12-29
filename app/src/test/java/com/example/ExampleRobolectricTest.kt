@@ -68,13 +68,9 @@ class ExampleRobolectricTest {
     }
 
     @Test
-    fun `curated radio stations contains only NewCity Radio`() {
+    fun `curated radio stations start empty`() {
         val streams = AudioNexusLibrary.curatedStreams
-        assertEquals("Curated radio stations must only contain NewCity Radio", 1, streams.size)
-        val newCityRadio = streams[0]
-        assertEquals("NewCity Radio", newCityRadio.title)
-        assertEquals("https://s3.free-shoutcast.com/stream/18246", newCityRadio.uri)
-        assertEquals("SHOUTCAST v2", newCityRadio.format)
+        assertTrue("Curated radio stations must start empty", streams.isEmpty())
     }
 
     @Test
@@ -613,18 +609,18 @@ class ExampleRobolectricTest {
     @Test
     fun `radio streams are never considered duplicates of local audio tracks`() {
         val stream = AudioTrackItem(
-            id = "stream_newcity_radio",
-            title = "NewCity Radio",
-            artist = "NewCity Radio Live",
-            uri = "https://s3.free-shoutcast.com/stream/18246",
+            id = "stream_aurora_nights",
+            title = "Aurora Nights Radio",
+            artist = "Aurora Nights Radio Live",
+            uri = "https://stream.example.com/aurora-nights-high",
             isStream = true,
             durationMs = 0L
         )
 
         val localSong = AudioTrackItem(
             id = "media_101",
-            title = "NewCity Radio", // Same title
-            artist = "NewCity Radio Live", // Same artist
+            title = "Aurora Nights Radio", // Same title
+            artist = "Aurora Nights Radio Live", // Same artist
             uri = "content://media/external/audio/media/101",
             isStream = false,
             durationMs = 180000L
@@ -662,10 +658,10 @@ class ExampleRobolectricTest {
         engine.setPlaylist(listOf(localSong1, localSong2), startIndex = 0, playImmediately = false)
 
         val stream = AudioTrackItem(
-            id = "stream_newcity",
-            title = "NewCity Radio",
-            artist = "NewCity Radio Live",
-            uri = "https://s3.free-shoutcast.com/stream/18246",
+            id = "stream_aurora_nights_2",
+            title = "Aurora Nights Radio",
+            artist = "Aurora Nights Radio Live",
+            uri = "https://stream.example.com/aurora-nights-high",
             isStream = true
         )
 
@@ -673,7 +669,7 @@ class ExampleRobolectricTest {
 
         assertEquals("Current track must be the exact radio stream", stream.uri, engine.currentTrack?.uri)
         assertTrue("Current track must be flagged as a stream", engine.currentTrack?.isStream == true)
-        assertEquals("Current track title must match stream title", "NewCity Radio", engine.currentTrack?.title)
+        assertEquals("Current track title must match stream title", "Aurora Nights Radio", engine.currentTrack?.title)
     }
 
     @Test

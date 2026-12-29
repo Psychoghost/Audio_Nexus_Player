@@ -23,7 +23,6 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import coil.compose.AsyncImage
 import coil.request.ImageRequest
-import com.example.R
 import com.example.model.AudioTrackItem
 import com.example.util.AlbumArtHelper
 
@@ -64,10 +63,7 @@ fun TrackArtworkThumbnail(
     }
 
     val imageBitmap = remember(artBitmap) { artBitmap.asImageBitmap() }
-    val isNewCity = remember(track?.id, track?.uri, track?.title, track?.artworkUri) {
-        AlbumArtHelper.isNewCityTrack(track)
-    }
-    val externalArtworkUri = track?.artworkUri?.takeIf { !isNewCity && it.isNotBlank() }
+    val externalArtworkUri = track?.artworkUri?.takeIf { it.isNotBlank() }
 
     Box(
         modifier = modifier
@@ -75,14 +71,7 @@ fun TrackArtworkThumbnail(
             .border(borderWidth, borderColor, shape),
         contentAlignment = Alignment.Center
     ) {
-        if (isNewCity) {
-            AsyncImage(
-                model = R.drawable.ic_newcity_radio,
-                contentDescription = contentDescription,
-                modifier = Modifier.fillMaxSize(),
-                contentScale = ContentScale.Crop
-            )
-        } else if (externalArtworkUri != null) {
+        if (externalArtworkUri != null) {
             val fallbackPainter = remember(imageBitmap) { BitmapPainter(imageBitmap) }
             val request = remember(context, externalArtworkUri, allowCrossfade) {
                 ImageRequest.Builder(context)

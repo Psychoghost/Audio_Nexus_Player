@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Psychoghost/Audio_Nexus_Player/releases/tag/v85.0"><img src="https://img.shields.io/badge/download-v85.0-00eaff?style=for-the-badge&labelColor=0d0d12" alt="Download v85.0" /></a>
+  <a href="https://github.com/Psychoghost/Audio_Nexus_Player/releases/tag/v86.0"><img src="https://img.shields.io/badge/download-v86.0-00eaff?style=for-the-badge&labelColor=0d0d12" alt="Download v86.0" /></a>
   <img src="https://img.shields.io/badge/Android-12%2B-3ddc84?style=for-the-badge&labelColor=0d0d12&logo=android&logoColor=3ddc84" alt="Android 12+" />
   <img src="https://img.shields.io/badge/Kotlin-2.2-7f52ff?style=for-the-badge&labelColor=0d0d12&logo=kotlin&logoColor=7f52ff" alt="Kotlin 2.2" />
   <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285f4?style=for-the-badge&labelColor=0d0d12&logo=jetpackcompose&logoColor=4285f4" alt="Jetpack Compose" />
@@ -41,7 +41,7 @@ Audio Nexus Player is a focused music player for Android that treats audio quali
 
 ## 📦 Install
 
-1. Grab the latest **`app-release.apk`** from the [releases page](https://github.com/Psychoghost/Audio_Nexus_Player/releases/tag/v85.0)
+1. Grab the latest **`app-release.apk`** from the [releases page](https://github.com/Psychoghost/Audio_Nexus_Player/releases/tag/v86.0)
 2. Enable *Install unknown apps* for your browser/file manager when prompted
 3. Install, open, and press play
 
@@ -64,7 +64,7 @@ cd Audio_Nexus_Player
 | | |
 |---|---|
 | **Package** | `com.audionexusplayer` |
-| **Version** | 85.0 (versionCode 85) |
+| **Version** | 86.0 (versionCode 86) |
 | **Min SDK** | 31 (Android 12) |
 | **Language** | Kotlin |
 | **UI** | Jetpack Compose |

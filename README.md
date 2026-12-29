@@ -71,7 +71,9 @@ cd Audio_Nexus_Player
 
 ## 📄 License
 
-Personal project by [Psychoghost](https://github.com/Psychoghost). All rights reserved.
+Released under the [GNU General Public License v3.0](LICENSE) — free to use, modify, and share, as long as derivatives stay open under the same license.
+
+Copyright © 2026 Raphy ([Psychoghost](https://github.com/Psychoghost))
 
 ---
 

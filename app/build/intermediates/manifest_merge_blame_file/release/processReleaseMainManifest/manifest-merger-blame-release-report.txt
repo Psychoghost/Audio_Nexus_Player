@@ -1,0 +1,516 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.audionexusplayer"
+4    android:versionCode="85"
+5    android:versionName="85.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="31"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:5:5-67
+11-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:6:5-79
+12-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:7:5-77
+13-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+14-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:8:5-92
+14-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:8:22-89
+15    <uses-permission android:name="android.permission.WAKE_LOCK" />
+15-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:9:5-68
+15-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:9:22-65
+16    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+16-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:10:5-75
+16-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:10:22-72
+17    <uses-permission
+17-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:11:5-107
+18        android:name="android.permission.READ_EXTERNAL_STORAGE"
+18-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:11:22-77
+19        android:maxSdkVersion="32" />
+19-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:11:78-104
+20    <uses-permission
+20-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:12:5-95
+21        android:name="android.permission.BLUETOOTH"
+21-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:12:22-65
+22        android:maxSdkVersion="30" />
+22-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:12:66-92
+23    <uses-permission
+23-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:13:5-101
+24        android:name="android.permission.BLUETOOTH_ADMIN"
+24-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:13:22-71
+25        android:maxSdkVersion="30" />
+25-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:13:72-98
+26    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+26-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:14:5-76
+26-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:14:22-73
+27    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+27-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:15:5-80
+27-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:15:22-77
+28    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+28-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:16:5-77
+28-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:16:22-74
+29    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+29-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/raphy/.gradle/caches/9.3.1/transforms/a620a82d927358121b1f96fe928234f5/transformed/recaptcha-18.7.1/AndroidManifest.xml:9:5-98
+29-->[com.google.android.recaptcha:recaptcha:18.7.1] /home/raphy/.gradle/caches/9.3.1/transforms/a620a82d927358121b1f96fe928234f5/transformed/recaptcha-18.7.1/AndroidManifest.xml:9:22-95
+30
+31    <permission
+31-->[androidx.core:core:1.18.0] /home/raphy/.gradle/caches/9.3.1/transforms/4de386c8e1e03a693be2a16550643755/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+32        android:name="com.audionexusplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+32-->[androidx.core:core:1.18.0] /home/raphy/.gradle/caches/9.3.1/transforms/4de386c8e1e03a693be2a16550643755/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+33        android:protectionLevel="signature" />
+33-->[androidx.core:core:1.18.0] /home/raphy/.gradle/caches/9.3.1/transforms/4de386c8e1e03a693be2a16550643755/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+34
+35    <uses-permission android:name="com.audionexusplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+35-->[androidx.core:core:1.18.0] /home/raphy/.gradle/caches/9.3.1/transforms/4de386c8e1e03a693be2a16550643755/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+35-->[androidx.core:core:1.18.0] /home/raphy/.gradle/caches/9.3.1/transforms/4de386c8e1e03a693be2a16550643755/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+36
+37    <application
+37-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:18:5-140:19
+38        android:allowBackup="true"
+38-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:19:9-35
+39        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+39-->[androidx.core:core:1.18.0] /home/raphy/.gradle/caches/9.3.1/transforms/4de386c8e1e03a693be2a16550643755/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+40        android:dataExtractionRules="@xml/data_extraction_rules"
+40-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:20:9-65
+41        android:extractNativeLibs="false"
+41-->INJECTED
+42        android:fullBackupContent="@xml/backup_rules"
+42-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:21:9-54
+43        android:icon="@mipmap/ic_launcher"
+43-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:22:9-43
+44        android:label="@string/app_name"
+44-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:23:9-41
+45        android:roundIcon="@mipmap/ic_launcher_round"
+45-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:24:9-54
+46        android:supportsRtl="true"
+46-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:25:9-35
+47        android:theme="@style/Theme.MyApplication"
+47-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:27:9-51
+48        android:usesCleartextTraffic="true" >
+48-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:26:9-44
+49        <activity
+49-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:29:9-38:20
+50            android:name="com.example.MainActivity"
+50-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:30:13-41
+51            android:exported="true"
+51-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:31:13-36
+52            android:label="@string/app_name"
+52-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:32:13-45
+53            android:theme="@style/Theme.MyApplication" >
+53-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:33:13-55
+54            <intent-filter>
+54-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:34:13-37:29
+55                <action android:name="android.intent.action.MAIN" />
+55-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:35:17-69
+55-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:35:25-66
+56
+57                <category android:name="android.intent.category.LAUNCHER" />
+57-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:36:17-77
+57-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:36:27-74
+58            </intent-filter>
+59        </activity>
+60
+61        <!-- Audio Nexus Playback Background Service -->
+62        <service
+62-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:41:9-44:61
+63            android:name="com.example.service.AudioNexusPlaybackService"
+63-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:42:13-62
+64            android:exported="false"
+64-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:43:13-37
+65            android:foregroundServiceType="mediaPlayback" />
+65-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:44:13-58
+66
+67        <!-- Audio Nexus Desktop App Widgets (All 4 Sizes Available for Homescreen) -->
+68        <receiver
+68-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:47:9-71:20
+69            android:name="com.example.widget.AudioNexusWidgetProvider"
+69-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:48:13-60
+70            android:exported="true"
+70-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:49:13-36
+71            android:label="@string/widget_label_standard" >
+71-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:50:13-58
+72            <intent-filter>
+72-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:51:13-67:29
+73                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+73-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:17-84
+73-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:25-81
+74                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+74-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:17-81
+74-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:25-78
+75                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+75-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:17-75
+75-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:25-72
+76                <action android:name="com.audionexusplayer.ACTION_PREV" />
+76-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:17-75
+76-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:25-72
+77                <action android:name="com.audionexusplayer.ACTION_EQ_TOGGLE" />
+77-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:56:17-80
+77-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:56:25-77
+78                <action android:name="com.audionexusplayer.ACTION_EQ_PRESET_CYCLE" />
+78-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:57:17-86
+78-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:57:25-83
+79                <action android:name="com.audionexusplayer.ACTION_EQ_FLAT" />
+79-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:58:17-78
+79-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:58:25-75
+80                <action android:name="com.audionexusplayer.ACTION_BASS_INC" />
+80-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:59:17-79
+80-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:59:25-76
+81                <action android:name="com.audionexusplayer.ACTION_BASS_DEC" />
+81-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:60:17-79
+81-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:60:25-76
+82                <action android:name="com.audionexusplayer.ACTION_BASS_CYCLE" />
+82-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:61:17-81
+82-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:61:25-78
+83                <action android:name="com.audionexusplayer.ACTION_PREAMP_INC" />
+83-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:62:17-81
+83-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:62:25-78
+84                <action android:name="com.audionexusplayer.ACTION_PREAMP_DEC" />
+84-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:63:17-81
+84-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:63:25-78
+85                <action android:name="com.audionexusplayer.ACTION_PREAMP_CYCLE" />
+85-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:64:17-83
+85-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:64:25-80
+86                <action android:name="com.audionexusplayer.ACTION_LOW_STEP" />
+86-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:65:17-79
+86-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:65:25-76
+87                <action android:name="com.audionexusplayer.ACTION_HIGH_STEP" />
+87-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:66:17-80
+87-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:66:25-77
+88            </intent-filter>
+89
+90            <meta-data
+90-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:68:13-70:67
+91                android:name="android.appwidget.provider"
+91-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:69:17-58
+92                android:resource="@xml/audio_nexus_widget_info" />
+92-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:70:17-64
+93        </receiver>
+94        <receiver
+94-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:73:9-86:20
+95            android:name="com.example.widget.AudioNexusCompactWidgetProvider"
+95-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:74:13-67
+96            android:exported="true"
+96-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:75:13-36
+97            android:label="@string/widget_label_compact" >
+97-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:76:13-57
+98            <intent-filter>
+98-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:77:13-82:29
+99                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+99-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:17-84
+99-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:25-81
+100                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+100-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:17-81
+100-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:25-78
+101                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+101-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:17-75
+101-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:25-72
+102                <action android:name="com.audionexusplayer.ACTION_PREV" />
+102-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:17-75
+102-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:25-72
+103            </intent-filter>
+104
+105            <meta-data
+105-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:68:13-70:67
+106                android:name="android.appwidget.provider"
+106-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:69:17-58
+107                android:resource="@xml/audio_nexus_widget_compact_info" />
+107-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:70:17-64
+108        </receiver>
+109        <receiver
+109-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:88:9-112:20
+110            android:name="com.example.widget.AudioNexusStudioWidgetProvider"
+110-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:89:13-66
+111            android:exported="true"
+111-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:90:13-36
+112            android:label="@string/widget_label_studio" >
+112-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:91:13-56
+113            <intent-filter>
+113-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:51:13-67:29
+114                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+114-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:17-84
+114-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:25-81
+115                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+115-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:17-81
+115-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:25-78
+116                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+116-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:17-75
+116-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:25-72
+117                <action android:name="com.audionexusplayer.ACTION_PREV" />
+117-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:17-75
+117-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:25-72
+118                <action android:name="com.audionexusplayer.ACTION_EQ_TOGGLE" />
+118-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:56:17-80
+118-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:56:25-77
+119                <action android:name="com.audionexusplayer.ACTION_EQ_PRESET_CYCLE" />
+119-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:57:17-86
+119-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:57:25-83
+120                <action android:name="com.audionexusplayer.ACTION_EQ_FLAT" />
+120-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:58:17-78
+120-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:58:25-75
+121                <action android:name="com.audionexusplayer.ACTION_BASS_INC" />
+121-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:59:17-79
+121-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:59:25-76
+122                <action android:name="com.audionexusplayer.ACTION_BASS_DEC" />
+122-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:60:17-79
+122-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:60:25-76
+123                <action android:name="com.audionexusplayer.ACTION_BASS_CYCLE" />
+123-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:61:17-81
+123-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:61:25-78
+124                <action android:name="com.audionexusplayer.ACTION_PREAMP_INC" />
+124-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:62:17-81
+124-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:62:25-78
+125                <action android:name="com.audionexusplayer.ACTION_PREAMP_DEC" />
+125-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:63:17-81
+125-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:63:25-78
+126                <action android:name="com.audionexusplayer.ACTION_PREAMP_CYCLE" />
+126-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:64:17-83
+126-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:64:25-80
+127                <action android:name="com.audionexusplayer.ACTION_LOW_STEP" />
+127-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:65:17-79
+127-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:65:25-76
+128                <action android:name="com.audionexusplayer.ACTION_HIGH_STEP" />
+128-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:66:17-80
+128-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:66:25-77
+129            </intent-filter>
+130
+131            <meta-data
+131-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:68:13-70:67
+132                android:name="android.appwidget.provider"
+132-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:69:17-58
+133                android:resource="@xml/audio_nexus_widget_studio_info" />
+133-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:70:17-64
+134        </receiver>
+135        <receiver
+135-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:114:9-138:20
+136            android:name="com.example.widget.AudioNexusConsoleWidgetProvider"
+136-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:115:13-67
+137            android:exported="true"
+137-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:116:13-36
+138            android:label="@string/widget_label_console" >
+138-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:117:13-57
+139            <intent-filter>
+139-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:51:13-67:29
+140                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+140-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:17-84
+140-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:52:25-81
+141                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+141-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:17-81
+141-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:53:25-78
+142                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+142-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:17-75
+142-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:54:25-72
+143                <action android:name="com.audionexusplayer.ACTION_PREV" />
+143-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:17-75
+143-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:55:25-72
+144                <action android:name="com.audionexusplayer.ACTION_EQ_TOGGLE" />
+144-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:56:17-80
+144-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:56:25-77
+145                <action android:name="com.audionexusplayer.ACTION_EQ_PRESET_CYCLE" />
+145-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:57:17-86
+145-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:57:25-83
+146                <action android:name="com.audionexusplayer.ACTION_EQ_FLAT" />
+146-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:58:17-78
+146-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:58:25-75
+147                <action android:name="com.audionexusplayer.ACTION_BASS_INC" />
+147-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:59:17-79
+147-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:59:25-76
+148                <action android:name="com.audionexusplayer.ACTION_BASS_DEC" />
+148-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:60:17-79
+148-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:60:25-76
+149                <action android:name="com.audionexusplayer.ACTION_BASS_CYCLE" />
+149-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:61:17-81
+149-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:61:25-78
+150                <action android:name="com.audionexusplayer.ACTION_PREAMP_INC" />
+150-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:62:17-81
+150-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:62:25-78
+151                <action android:name="com.audionexusplayer.ACTION_PREAMP_DEC" />
+151-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:63:17-81
+151-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:63:25-78
+152                <action android:name="com.audionexusplayer.ACTION_PREAMP_CYCLE" />
+152-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:64:17-83
+152-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:64:25-80
+153                <action android:name="com.audionexusplayer.ACTION_LOW_STEP" />
+153-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:65:17-79
+153-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:65:25-76
+154                <action android:name="com.audionexusplayer.ACTION_HIGH_STEP" />
+154-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:66:17-80
+154-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:66:25-77
+155            </intent-filter>
+156
+157            <meta-data
+157-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:68:13-70:67
+158                android:name="android.appwidget.provider"
+158-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:69:17-58
+159                android:resource="@xml/audio_nexus_widget_console_info" />
+159-->/home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/AndroidManifest.xml:70:17-64
+160        </receiver>
+161
+162        <service
+162-->[com.google.firebase:firebase-appcheck-debug:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/858693185585e4e943f233e804c77500/transformed/firebase-appcheck-debug-19.4.0/AndroidManifest.xml:22:9-28:19
+163            android:name="com.google.firebase.components.ComponentDiscoveryService"
+163-->[com.google.firebase:firebase-appcheck-debug:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/858693185585e4e943f233e804c77500/transformed/firebase-appcheck-debug-19.4.0/AndroidManifest.xml:23:13-84
+164            android:directBootAware="true"
+164-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:32:13-43
+165            android:exported="false" >
+165-->[com.google.firebase:firebase-appcheck-debug:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/858693185585e4e943f233e804c77500/transformed/firebase-appcheck-debug-19.4.0/AndroidManifest.xml:24:13-37
+166            <meta-data
+166-->[com.google.firebase:firebase-appcheck-debug:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/858693185585e4e943f233e804c77500/transformed/firebase-appcheck-debug-19.4.0/AndroidManifest.xml:25:13-27:85
+167                android:name="com.google.firebase.components:com.google.firebase.appcheck.debug.FirebaseAppCheckDebugRegistrar"
+167-->[com.google.firebase:firebase-appcheck-debug:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/858693185585e4e943f233e804c77500/transformed/firebase-appcheck-debug-19.4.0/AndroidManifest.xml:26:17-128
+168                android:value="com.google.firebase.components.ComponentRegistrar" />
+168-->[com.google.firebase:firebase-appcheck-debug:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/858693185585e4e943f233e804c77500/transformed/firebase-appcheck-debug-19.4.0/AndroidManifest.xml:27:17-82
+169            <meta-data
+169-->[com.google.firebase:firebase-appcheck-recaptcha:19.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/006e2bbe44fd26ab4657e304f8c9f40a/transformed/firebase-appcheck-recaptcha-19.2.0/AndroidManifest.xml:24:13-26:85
+170                android:name="com.google.firebase.components:com.google.firebase.appcheck.recaptcha.FirebaseAppCheckRecaptchaRegistrar"
+170-->[com.google.firebase:firebase-appcheck-recaptcha:19.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/006e2bbe44fd26ab4657e304f8c9f40a/transformed/firebase-appcheck-recaptcha-19.2.0/AndroidManifest.xml:25:17-136
+171                android:value="com.google.firebase.components.ComponentRegistrar" />
+171-->[com.google.firebase:firebase-appcheck-recaptcha:19.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/006e2bbe44fd26ab4657e304f8c9f40a/transformed/firebase-appcheck-recaptcha-19.2.0/AndroidManifest.xml:26:17-82
+172            <meta-data
+172-->[com.google.firebase:firebase-ai:17.15.0] /home/raphy/.gradle/caches/9.3.1/transforms/c8dbac372ac24309295c7ca96fd230b9/transformed/firebase-ai-17.15.0/AndroidManifest.xml:31:13-33:85
+173                android:name="com.google.firebase.components:com.google.firebase.ai.FirebaseAIRegistrar"
+173-->[com.google.firebase:firebase-ai:17.15.0] /home/raphy/.gradle/caches/9.3.1/transforms/c8dbac372ac24309295c7ca96fd230b9/transformed/firebase-ai-17.15.0/AndroidManifest.xml:32:17-105
+174                android:value="com.google.firebase.components.ComponentRegistrar" />
+174-->[com.google.firebase:firebase-ai:17.15.0] /home/raphy/.gradle/caches/9.3.1/transforms/c8dbac372ac24309295c7ca96fd230b9/transformed/firebase-ai-17.15.0/AndroidManifest.xml:33:17-82
+175            <meta-data
+175-->[com.google.firebase:firebase-appcheck:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/ab795556d759909539ad30c0999be752/transformed/firebase-appcheck-19.4.0/AndroidManifest.xml:25:13-27:85
+176                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+176-->[com.google.firebase:firebase-appcheck:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/ab795556d759909539ad30c0999be752/transformed/firebase-appcheck-19.4.0/AndroidManifest.xml:26:17-120
+177                android:value="com.google.firebase.components.ComponentRegistrar" />
+177-->[com.google.firebase:firebase-appcheck:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/ab795556d759909539ad30c0999be752/transformed/firebase-appcheck-19.4.0/AndroidManifest.xml:27:17-82
+178            <meta-data
+178-->[com.google.firebase:firebase-appcheck:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/ab795556d759909539ad30c0999be752/transformed/firebase-appcheck-19.4.0/AndroidManifest.xml:28:13-30:85
+179                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+179-->[com.google.firebase:firebase-appcheck:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/ab795556d759909539ad30c0999be752/transformed/firebase-appcheck-19.4.0/AndroidManifest.xml:29:17-117
+180                android:value="com.google.firebase.components.ComponentRegistrar" />
+180-->[com.google.firebase:firebase-appcheck:19.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/ab795556d759909539ad30c0999be752/transformed/firebase-appcheck-19.4.0/AndroidManifest.xml:30:17-82
+181            <meta-data
+181-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:35:13-37:85
+182                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+182-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:36:17-109
+183                android:value="com.google.firebase.components.ComponentRegistrar" />
+183-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:37:17-82
+184        </service>
+185
+186        <activity
+186-->[com.google.android.gms:play-services-base:18.9.0] /home/raphy/.gradle/caches/9.3.1/transforms/b89302f45d82c74881a3bc8a0a365898/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:9-22:45
+187            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+187-->[com.google.android.gms:play-services-base:18.9.0] /home/raphy/.gradle/caches/9.3.1/transforms/b89302f45d82c74881a3bc8a0a365898/transformed/play-services-base-18.9.0/AndroidManifest.xml:20:19-85
+188            android:exported="false"
+188-->[com.google.android.gms:play-services-base:18.9.0] /home/raphy/.gradle/caches/9.3.1/transforms/b89302f45d82c74881a3bc8a0a365898/transformed/play-services-base-18.9.0/AndroidManifest.xml:22:19-43
+189            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+189-->[com.google.android.gms:play-services-base:18.9.0] /home/raphy/.gradle/caches/9.3.1/transforms/b89302f45d82c74881a3bc8a0a365898/transformed/play-services-base-18.9.0/AndroidManifest.xml:21:19-78
+190
+191        <provider
+191-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:23:9-28:39
+192            android:name="com.google.firebase.provider.FirebaseInitProvider"
+192-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:24:13-77
+193            android:authorities="com.audionexusplayer.firebaseinitprovider"
+193-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:25:13-72
+194            android:directBootAware="true"
+194-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:26:13-43
+195            android:exported="false"
+195-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:27:13-37
+196            android:initOrder="100" />
+196-->[com.google.firebase:firebase-common:22.2.0] /home/raphy/.gradle/caches/9.3.1/transforms/dd4e81a1ce23421dfb2a6754b632a776/transformed/firebase-common-22.2.0/AndroidManifest.xml:28:13-36
+197
+198        <service
+198-->[androidx.room:room-runtime-android:2.7.0] /home/raphy/.gradle/caches/9.3.1/transforms/df3e39a6a87d3f1ebf282fb71f01502d/transformed/room-runtime-release/AndroidManifest.xml:24:9-28:63
+199            android:name="androidx.room.MultiInstanceInvalidationService"
+199-->[androidx.room:room-runtime-android:2.7.0] /home/raphy/.gradle/caches/9.3.1/transforms/df3e39a6a87d3f1ebf282fb71f01502d/transformed/room-runtime-release/AndroidManifest.xml:25:13-74
+200            android:directBootAware="true"
+200-->[androidx.room:room-runtime-android:2.7.0] /home/raphy/.gradle/caches/9.3.1/transforms/df3e39a6a87d3f1ebf282fb71f01502d/transformed/room-runtime-release/AndroidManifest.xml:26:13-43
+201            android:exported="false" />
+201-->[androidx.room:room-runtime-android:2.7.0] /home/raphy/.gradle/caches/9.3.1/transforms/df3e39a6a87d3f1ebf282fb71f01502d/transformed/room-runtime-release/AndroidManifest.xml:27:13-37
+202
+203        <provider
+203-->[androidx.emoji2:emoji2:1.3.0] /home/raphy/.gradle/caches/9.3.1/transforms/d97115d1f2340fe300ab03d979476b45/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+204            android:name="androidx.startup.InitializationProvider"
+204-->[androidx.emoji2:emoji2:1.3.0] /home/raphy/.gradle/caches/9.3.1/transforms/d97115d1f2340fe300ab03d979476b45/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+205            android:authorities="com.audionexusplayer.androidx-startup"
+205-->[androidx.emoji2:emoji2:1.3.0] /home/raphy/.gradle/caches/9.3.1/transforms/d97115d1f2340fe300ab03d979476b45/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+206            android:exported="false" >
+206-->[androidx.emoji2:emoji2:1.3.0] /home/raphy/.gradle/caches/9.3.1/transforms/d97115d1f2340fe300ab03d979476b45/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+207            <meta-data
+207-->[androidx.emoji2:emoji2:1.3.0] /home/raphy/.gradle/caches/9.3.1/transforms/d97115d1f2340fe300ab03d979476b45/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+208                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+208-->[androidx.emoji2:emoji2:1.3.0] /home/raphy/.gradle/caches/9.3.1/transforms/d97115d1f2340fe300ab03d979476b45/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+209                android:value="androidx.startup" />
+209-->[androidx.emoji2:emoji2:1.3.0] /home/raphy/.gradle/caches/9.3.1/transforms/d97115d1f2340fe300ab03d979476b45/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+210            <meta-data
+210-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/raphy/.gradle/caches/9.3.1/transforms/fe7dc7ea5a42f64e28ffdb52152a231d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+211                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+211-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/raphy/.gradle/caches/9.3.1/transforms/fe7dc7ea5a42f64e28ffdb52152a231d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+212                android:value="androidx.startup" />
+212-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/raphy/.gradle/caches/9.3.1/transforms/fe7dc7ea5a42f64e28ffdb52152a231d/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+213            <meta-data
+213-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+214                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+214-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+215                android:value="androidx.startup" />
+215-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+216        </provider>
+217
+218        <receiver
+218-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+219            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+219-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+220            android:directBootAware="false"
+220-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+221            android:enabled="true"
+221-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+222            android:exported="true"
+222-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+223            android:permission="android.permission.DUMP" >
+223-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+224            <intent-filter>
+224-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+225                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+225-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+225-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+226            </intent-filter>
+227            <intent-filter>
+227-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+228                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+228-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+228-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+229            </intent-filter>
+230            <intent-filter>
+230-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+231                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+231-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+232            </intent-filter>
+233            <intent-filter>
+233-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+234                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+234-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+234-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/raphy/.gradle/caches/9.3.1/transforms/d58675426e86d105f7748f9275300e34/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+235            </intent-filter>
+236        </receiver>
+237
+238        <meta-data
+238-->[com.google.android.gms:play-services-basement:18.9.0] /home/raphy/.gradle/caches/9.3.1/transforms/21ccea98ca80f546dacea15cbc7e54b9/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+239            android:name="com.google.android.gms.version"
+239-->[com.google.android.gms:play-services-basement:18.9.0] /home/raphy/.gradle/caches/9.3.1/transforms/21ccea98ca80f546dacea15cbc7e54b9/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+240            android:value="@integer/google_play_services_version" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+240-->[com.google.android.gms:play-services-basement:18.9.0] /home/raphy/.gradle/caches/9.3.1/transforms/21ccea98ca80f546dacea15cbc7e54b9/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+241        <activity
+241-->[com.google.android.play:core-common:2.0.4] /home/raphy/.gradle/caches/9.3.1/transforms/5b4735eb6b432d365ff78faf43536125/transformed/core-common-2.0.4/AndroidManifest.xml:14:9-18:65
+242            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+242-->[com.google.android.play:core-common:2.0.4] /home/raphy/.gradle/caches/9.3.1/transforms/5b4735eb6b432d365ff78faf43536125/transformed/core-common-2.0.4/AndroidManifest.xml:15:13-93
+243            android:exported="false"
+243-->[com.google.android.play:core-common:2.0.4] /home/raphy/.gradle/caches/9.3.1/transforms/5b4735eb6b432d365ff78faf43536125/transformed/core-common-2.0.4/AndroidManifest.xml:16:13-37
+244            android:stateNotNeeded="true"
+244-->[com.google.android.play:core-common:2.0.4] /home/raphy/.gradle/caches/9.3.1/transforms/5b4735eb6b432d365ff78faf43536125/transformed/core-common-2.0.4/AndroidManifest.xml:17:13-42
+245            android:theme="@style/Theme.PlayCore.Transparent" />
+245-->[com.google.android.play:core-common:2.0.4] /home/raphy/.gradle/caches/9.3.1/transforms/5b4735eb6b432d365ff78faf43536125/transformed/core-common-2.0.4/AndroidManifest.xml:18:13-62
+246    </application>
+247
+248</manifest>

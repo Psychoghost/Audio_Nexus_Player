@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="#161922">
+
+    <!-- Top Deck: Title Bar (100% width) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="22dp"
+        android:background="#232733"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="▲ AUDIO NEXUS MASTER CONSOLE"
+            android:textColor="#00E5FF"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_format_badge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:singleLine="true"
+            android:ellipsize="marquee"
+            android:text="24-bit 96kHz FLAC"
+            android:textColor="#00FF66"
+            android:textSize="9sp" />
+    </LinearLayout>
+
+    <!-- LCD Box: 100% width; track info on left, album artwork on right -->
+    <LinearLayout
+        android:id="@+id/widget_lcd_box"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="4dp"
+        android:background="#06090D"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/widget_time_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="00:00"
+                    android:textColor="#39FF14"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:typeface="monospace" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="● 4x4 CONSOLE"
+                    android:textColor="#00E5FF"
+                    android:textSize="10sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/widget_title_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="marquee"
+                android:singleLine="true"
+                android:text="Audio Nexus - Ready"
+                android:textColor="#39FF14"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/widget_artist_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:singleLine="true"
+                android:text="Select track or stream"
+                android:textColor="#00E5FF"
+                android:textSize="11sp" />
+
+            <!-- Scaled Master Console Visual Equalizer Display -->
+            <ImageView
+                android:id="@+id/widget_visualizer_image"
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:layout_marginTop="5dp"
+                android:scaleType="fitXY"
+                android:contentDescription="Visual Equalizer" />
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/widget_album_art"
+            android:layout_width="68dp"
+            android:layout_height="68dp"
+            android:layout_marginStart="8dp"
+            android:layout_gravity="center_vertical"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_widget_album_placeholder"
+            android:contentDescription="Album Artwork" />
+    </LinearLayout>
+
+    <!-- Controls Row: 100% width -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="34dp"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/widget_btn_prev"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#2A2F3D"
+            android:contentDescription="@string/prev"
+            android:src="@android:drawable/ic_media_previous" />
+
+        <ImageButton
+            android:id="@+id/widget_btn_play_pause"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1.2"
+            android:background="#363C4E"
+            android:contentDescription="@string/play"
+            android:src="@android:drawable/ic_media_play" />
+
+        <ImageButton
+            android:id="@+id/widget_btn_next"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1"
+            android:background="#2A2F3D"
+            android:contentDescription="@string/next"
+            android:src="@android:drawable/ic_media_next" />
+
+        <Button
+            android:id="@+id/widget_btn_open"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="4dp"
+            android:layout_weight="1.2"
+            android:background="#1E232F"
+            android:text="APP"
+            android:textColor="#00E5FF"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Lower Deck: Interactive Master EQ Console -->
+    <LinearLayout
+        android:id="@+id/widget_console_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:background="#0A0E14"
+        android:orientation="vertical"
+        android:padding="3dp">
+
+        <!-- Row 1: EQ Master Mode & Preset Selection -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/widget_btn_eq_toggle"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#1E232F"
+                android:text="EQ: ON"
+                android:textColor="#00FF66"
+                android:textSize="9sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/widget_btn_eq_preset"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="3dp"
+                android:layout_weight="1.3"
+                android:background="#1E232F"
+                android:text="PRST: ROCK ▾"
+                android:textColor="#00E5FF"
+                android:textSize="9sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/widget_btn_eq_flat"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="3dp"
+                android:layout_weight="0.8"
+                android:background="#1E232F"
+                android:text="FLAT"
+                android:textColor="#F59E0B"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/widget_btn_eq_full"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="3dp"
+                android:layout_weight="1"
+                android:background="#2A2F3D"
+                android:text="10-BAND ↗"
+                android:textColor="#FFFFFF"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Row 2: Direct Parameter Quick-Adjusters (Bass, Preamp, Low, High) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:layout_marginTop="3dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- Bass Boost Adjuster -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1.1"
+                android:background="#121722"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="1dp">
+
+                <Button
+                    android:id="@+id/widget_btn_bass_dec"
+                    android:layout_width="22dp"
+                    android:layout_height="match_parent"
+                    android:background="#1E232F"
+                    android:text="-"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/widget_text_bass"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="BASS 50%"
+                    android:textColor="#00E5FF"
+                    android:textSize="8sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/widget_btn_bass_inc"
+                    android:layout_width="22dp"
+                    android:layout_height="match_parent"
+                    android:background="#1E232F"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Preamp Gain Adjuster -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="3dp"
+                android:layout_weight="1.1"
+                android:background="#121722"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="1dp">
+
+                <Button
+                    android:id="@+id/widget_btn_preamp_dec"
+                    android:layout_width="22dp"
+                    android:layout_height="match_parent"
+                    android:background="#1E232F"
+                    android:text="-"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/widget_text_preamp"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="PRE +0dB"
+                    android:textColor="#00FF66"
+                    android:textSize="8sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/widget_btn_preamp_inc"
+                    android:layout_width="22dp"
+                    android:layout_height="match_parent"
+                    android:background="#1E232F"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Low & High EQ Band Steppers -->
+            <Button
+                android:id="@+id/widget_btn_low_step"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="3dp"
+                android:layout_weight="0.8"
+                android:background="#1E232F"
+                android:text="LOW +"
+                android:textColor="#38BDF8"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/widget_btn_high_step"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="3dp"
+                android:layout_weight="0.8"
+                android:background="#1E232F"
+                android:text="HIGH +"
+                android:textColor="#A855F7"
+                android:textSize="8sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

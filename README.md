@@ -76,5 +76,5 @@ Personal project by [Psychoghost](https://github.com/Psychoghost). All rights re
 ---
 
 <p align="center">
-  <sub>Built with ⚡ by Raphy</sub>
+  <sub>Built with ❤️ by Raphy</sub>
 </p>

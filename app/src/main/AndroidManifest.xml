@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.MyApplication">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Audio Nexus Playback Background Service -->
+        <service
+            android:name=".service.AudioNexusPlaybackService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <!-- Audio Nexus Desktop App Widgets (All 4 Sizes Available for Homescreen) -->
+        <receiver
+            android:name=".widget.AudioNexusWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_label_standard">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+                <action android:name="com.audionexusplayer.ACTION_PREV" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_TOGGLE" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_PRESET_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_FLAT" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_INC" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_DEC" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_INC" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_DEC" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_LOW_STEP" />
+                <action android:name="com.audionexusplayer.ACTION_HIGH_STEP" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/audio_nexus_widget_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.AudioNexusCompactWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_label_compact">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+                <action android:name="com.audionexusplayer.ACTION_PREV" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/audio_nexus_widget_compact_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.AudioNexusStudioWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_label_studio">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+                <action android:name="com.audionexusplayer.ACTION_PREV" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_TOGGLE" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_PRESET_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_FLAT" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_INC" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_DEC" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_INC" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_DEC" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_LOW_STEP" />
+                <action android:name="com.audionexusplayer.ACTION_HIGH_STEP" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/audio_nexus_widget_studio_info" />
+        </receiver>
+
+        <receiver
+            android:name=".widget.AudioNexusConsoleWidgetProvider"
+            android:exported="true"
+            android:label="@string/widget_label_console">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.audionexusplayer.ACTION_PLAY_PAUSE" />
+                <action android:name="com.audionexusplayer.ACTION_NEXT" />
+                <action android:name="com.audionexusplayer.ACTION_PREV" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_TOGGLE" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_PRESET_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_EQ_FLAT" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_INC" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_DEC" />
+                <action android:name="com.audionexusplayer.ACTION_BASS_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_INC" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_DEC" />
+                <action android:name="com.audionexusplayer.ACTION_PREAMP_CYCLE" />
+                <action android:name="com.audionexusplayer.ACTION_LOW_STEP" />
+                <action android:name="com.audionexusplayer.ACTION_HIGH_STEP" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/audio_nexus_widget_console_info" />
+        </receiver>
+
+    </application>
+
+</manifest>

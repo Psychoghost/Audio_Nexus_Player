@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Audio Nexus</string>
+    <string name="widget_label_standard">Standard Player</string>
+    <string name="widget_label_compact">Compact Mini</string>
+    <string name="widget_label_studio">Studio Deck</string>
+    <string name="widget_label_console">Master Console</string>
+    <string name="widget_description">Audio Nexus Desktop Player</string>
+    <string name="widget_description_standard">Audio Nexus Standard Player</string>
+    <string name="widget_description_compact">Audio Nexus Compact Mini</string>
+    <string name="widget_description_studio">Audio Nexus Studio Deck</string>
+    <string name="widget_description_console">Audio Nexus Master Console</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="prev">Previous</string>
+</resources>

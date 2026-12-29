@@ -1,0 +1,6 @@
+{
+  "name": "Audio Nexus",
+  "description": "Audio Nexus high-resolution audio player with Shoutcast streaming, customizable audiophile equalizer, desktop home screen widget, and retro Audio Nexus skin aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

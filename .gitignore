@@ -1,16 +1,27 @@
-# Gradle / Android build outputs
-.gradle/
-build/
-app/build/
-.kotlin/
-local.properties
-.cxx/
-
-# Signing artifacts (kept locally, never committed)
-my-upload-key.jks
-signing-pass.txt
-
-# Misc
 *.iml
-.idea/
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
 .DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+debug.keystore.base64
+.build-outputs/
+public/
+*.apk
+*.aab
+my-upload-key.jks
+*.jks
+signing/
+signing-pass.txt

@@ -1,8 +1,0 @@
-com.example.app-pngs-0 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/build/generated/res/pngs/release
-com.example.app-res-1 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/build/generated/res/processReleaseGoogleServices
-com.example.app-updated_navigation_xml-2 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/build/generated/updated_navigation_xml/release
-com.example.app-packageReleaseResources-3 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
-com.example.app-packageReleaseResources-4 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
-com.example.app-release-5 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/build/intermediates/merged_res/release/mergeReleaseResources
-com.example.app-main-6 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/main/res
-com.example.app-release-7 /home/raphy/.openclaw/workspace/Audio-Nexus-Player/app/src/release/res
